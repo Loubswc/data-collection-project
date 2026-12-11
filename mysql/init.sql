@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS measurements (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	source VARCHAR(100) NOT NULL,
+	random_number INT NOT NULL,
+	recorded_at DATETIME NOT NULL
+);
